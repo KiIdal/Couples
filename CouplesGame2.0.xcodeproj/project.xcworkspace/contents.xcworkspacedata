@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "self:">
+   </FileRef>
+   <FileRef
+      location = "group:CouplesMemoryGameView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:CouplesMemoryGameView 2.swift">
+   </FileRef>
+   <FileRef
+      location = "group:GamePlayView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:CouplesMemoryGameView 3.swift">
+   </FileRef>
+   <FileRef
+      location = "group:GamePlayView 2.swift">
+   </FileRef>
+   <FileRef
+      location = "group:CouplesMemoryGameView 4.swift">
+   </FileRef>
+   <FileRef
+      location = "group:GamePlayView 3.swift">
+   </FileRef>
+   <FileRef
+      location = "group:CouplesMemoryGameView 5.swift">
+   </FileRef>
+   <FileRef
+      location = "group:GamePlayView 4.swift">
+   </FileRef>
+</Workspace>
